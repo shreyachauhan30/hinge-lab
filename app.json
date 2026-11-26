@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Hinge Lab",
+    "slug": "hinge-lab",
+    "scheme": "hingelab",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.geekyants.hingelab",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.geekyants.hingelab"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+ios/
+android/
+.expo/
+dist/
+results/video/
+*.log
+.DS_Store
+results/media/*.mp4

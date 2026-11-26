@@ -1,0 +1,417 @@
+{
+  "env": [
+    {
+      "type": "env",
+      "runId": "env",
+      "t": 1795413701830,
+      "platform": "ios",
+      "osVersion": "27.1",
+      "isAvailable": true,
+      "hinge": {
+        "angle": 180,
+        "status": "fullyOpen"
+      }
+    },
+    {
+      "type": "env",
+      "runId": "env",
+      "t": 1795435691550,
+      "platform": "ios",
+      "osVersion": "27.1",
+      "isAvailable": true,
+      "hinge": {
+        "angle": 0,
+        "status": "closed"
+      }
+    },
+    {
+      "type": "env",
+      "runId": "env",
+      "t": 1795450288802,
+      "platform": "ios",
+      "osVersion": "27.0",
+      "isAvailable": false,
+      "hinge": null
+    }
+  ],
+  "retriedCommands": [
+    {
+      "runId": "calib-portrait-3",
+      "target": 117
+    },
+    {
+      "runId": "calib-portrait-3",
+      "target": 111
+    },
+    {
+      "runId": "calib-landscape-1",
+      "target": 31
+    },
+    {
+      "runId": "calib-landscape-1",
+      "target": 103
+    },
+    {
+      "runId": "steps-A-none-3",
+      "target": 60
+    }
+  ],
+  "accuracy": {
+    "meanAbsDeviation": 2.4633477854706682,
+    "maxAbsDeviation": 5.44444465637207
+  },
+  "transitions": {
+    "portrait|closed → partiallyOpen|opening": {
+      "mean": 174.05555725097656,
+      "min": 174.05555725097656,
+      "max": 174.05555725097656,
+      "n": 3
+    },
+    "portrait|partiallyOpen → fullyOpen|opening": {
+      "mean": 180,
+      "min": 180,
+      "max": 180,
+      "n": 3
+    },
+    "portrait|fullyOpen → partiallyOpen|closing": {
+      "mean": 174.05555725097656,
+      "min": 174.05555725097656,
+      "max": 174.05555725097656,
+      "n": 3
+    },
+    "portrait|partiallyOpen → closed|closing": {
+      "mean": 19.166667938232422,
+      "min": 19.166667938232422,
+      "max": 19.166667938232422,
+      "n": 3
+    },
+    "landscape|closed → partiallyOpen|opening": {
+      "mean": 174.05555725097656,
+      "min": 174.05555725097656,
+      "max": 174.05555725097656,
+      "n": 3
+    },
+    "landscape|partiallyOpen → fullyOpen|opening": {
+      "mean": 180,
+      "min": 180,
+      "max": 180,
+      "n": 3
+    },
+    "landscape|fullyOpen → partiallyOpen|closing": {
+      "mean": 174.05555725097656,
+      "min": 174.05555725097656,
+      "max": 174.05555725097656,
+      "n": 3
+    },
+    "landscape|partiallyOpen → closed|closing": {
+      "mean": 12.777778625488281,
+      "min": 0,
+      "max": 19.166667938232422,
+      "n": 3
+    }
+  },
+  "latency": {
+    "A|none": {
+      "e2eMean": 1243.7563025210084,
+      "e2eP95": 2185,
+      "e2eAfterCliMean": -85.57142857142857,
+      "uiToJsMean": 0.2230769230769231,
+      "uiToJsP95": 1,
+      "effectMean": 0.875,
+      "effectP95": 2,
+      "appliedPct": 100,
+      "tabletopMean": 0.96,
+      "tabletopP95": 2,
+      "rendersPerRun": 34,
+      "runs": 5
+    },
+    "A|moderate": {
+      "e2eMean": 837.4416666666667,
+      "e2eP95": 950,
+      "e2eAfterCliMean": -67.29166666666667,
+      "uiToJsMean": 1.123076923076923,
+      "uiToJsP95": 6,
+      "effectMean": 1.2166666666666666,
+      "effectP95": 6,
+      "appliedPct": 100,
+      "tabletopMean": 1.6,
+      "tabletopP95": 6,
+      "rendersPerRun": 34,
+      "runs": 5
+    },
+    "A|heavy": {
+      "e2eMean": 734.125,
+      "e2eP95": 804,
+      "e2eAfterCliMean": -75.79166666666667,
+      "uiToJsMean": 20.338461538461537,
+      "uiToJsP95": 47,
+      "effectMean": 20.125,
+      "effectP95": 46,
+      "appliedPct": 100,
+      "tabletopMean": 24.88,
+      "tabletopP95": 48,
+      "rendersPerRun": 34,
+      "runs": 5
+    },
+    "B|none": {
+      "e2eMean": 825.7666666666667,
+      "e2eP95": 899,
+      "e2eAfterCliMean": -65.09166666666667,
+      "uiToJsMean": 0.09230769230769231,
+      "uiToJsP95": 1,
+      "effectMean": 0.06666666666666667,
+      "effectP95": 1,
+      "appliedPct": 100,
+      "tabletopMean": 0.84,
+      "tabletopP95": 2,
+      "rendersPerRun": 13,
+      "runs": 5
+    },
+    "B|moderate": {
+      "e2eMean": 810.475,
+      "e2eP95": 897,
+      "e2eAfterCliMean": -72.54166666666667,
+      "uiToJsMean": 1.146153846153846,
+      "uiToJsP95": 6,
+      "effectMean": 1.0916666666666666,
+      "effectP95": 6,
+      "appliedPct": 100,
+      "tabletopMean": 1.72,
+      "tabletopP95": 6,
+      "rendersPerRun": 13,
+      "runs": 5
+    },
+    "B|heavy": {
+      "e2eMean": 737.2833333333333,
+      "e2eP95": 810,
+      "e2eAfterCliMean": -71.09166666666667,
+      "uiToJsMean": 20.638461538461538,
+      "uiToJsP95": 48,
+      "effectMean": 20.516666666666666,
+      "effectP95": 48,
+      "appliedPct": 100,
+      "tabletopMean": 23.12,
+      "tabletopP95": 49,
+      "rendersPerRun": 13.4,
+      "runs": 5
+    },
+    "C|none": {
+      "e2eMean": 824.5,
+      "e2eP95": 909,
+      "e2eAfterCliMean": -65.26666666666667,
+      "uiToJsMean": 0.16923076923076924,
+      "uiToJsP95": 1,
+      "effectMean": 9.4,
+      "effectP95": 16,
+      "appliedPct": 100,
+      "tabletopMean": 9,
+      "tabletopP95": 15,
+      "rendersPerRun": 13,
+      "runs": 5
+    },
+    "C|moderate": {
+      "e2eMean": 820.325,
+      "e2eP95": 882,
+      "e2eAfterCliMean": -64.83333333333333,
+      "uiToJsMean": 1,
+      "uiToJsP95": 6,
+      "effectMean": 9.333333333333334,
+      "effectP95": 16,
+      "appliedPct": 100,
+      "tabletopMean": 13.56,
+      "tabletopP95": 21,
+      "rendersPerRun": 13,
+      "runs": 5
+    },
+    "C|heavy": {
+      "e2eMean": 740.375,
+      "e2eP95": 809,
+      "e2eAfterCliMean": -63.05833333333333,
+      "uiToJsMean": 19.923076923076923,
+      "uiToJsP95": 48,
+      "effectMean": 9.875,
+      "effectP95": 15,
+      "appliedPct": 100,
+      "tabletopMean": 34.6,
+      "tabletopP95": 65,
+      "rendersPerRun": 12.8,
+      "runs": 5
+    }
+  },
+  "sweep": {
+    "slow|A|none": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 274.8,
+      "hingeEventsPerSecond": 20.962117147178507
+    },
+    "slow|A|moderate": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 263.4,
+      "hingeEventsPerSecond": 18.923818306801007
+    },
+    "slow|A|heavy": {
+      "lagFramePct": 26.5,
+      "meanLag": 0.45125984725498014,
+      "maxLag": 7.125000000000001,
+      "longFrames": 0,
+      "rendersPerRun": 246.2,
+      "hingeEventsPerSecond": 19.810065673945218
+    },
+    "slow|B|none": {
+      "lagFramePct": 0.023809523809523808,
+      "meanLag": 0.0013591270219712028,
+      "maxLag": 5.708333492279052,
+      "longFrames": 0,
+      "rendersPerRun": 12,
+      "hingeEventsPerSecond": 20.901614249665954
+    },
+    "slow|B|moderate": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 12,
+      "hingeEventsPerSecond": 19.01672754796146
+    },
+    "slow|B|heavy": {
+      "lagFramePct": 19.428571428571427,
+      "meanLag": 0.31822419291450865,
+      "maxLag": 7.124999999999972,
+      "longFrames": 0,
+      "rendersPerRun": 12,
+      "hingeEventsPerSecond": 19.729196408742954
+    },
+    "slow|C|none": {
+      "lagFramePct": 25.5,
+      "meanLag": 0.42857142857142855,
+      "maxLag": 6.4166717529296875,
+      "longFrames": 0,
+      "rendersPerRun": 9,
+      "hingeEventsPerSecond": 20.830860659824918
+    },
+    "slow|C|moderate": {
+      "lagFramePct": 25.525114155251142,
+      "meanLag": 0.410958904109589,
+      "maxLag": 7.125000000000001,
+      "longFrames": 0,
+      "rendersPerRun": 9,
+      "hingeEventsPerSecond": 19.096075502609196
+    },
+    "slow|C|heavy": {
+      "lagFramePct": 26.523809523809526,
+      "meanLag": 0.42857142857142855,
+      "maxLag": 7.125000000000001,
+      "longFrames": 0,
+      "rendersPerRun": 9,
+      "hingeEventsPerSecond": 19.501695989086127
+    },
+    "fast|A|none": {
+      "lagFramePct": 0.05747126436781609,
+      "meanLag": 0.004501912785672594,
+      "maxLag": 7.8333282470703125,
+      "longFrames": 0,
+      "rendersPerRun": 75.2,
+      "hingeEventsPerSecond": 14.925576914710422
+    },
+    "fast|A|moderate": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 73.4,
+      "hingeEventsPerSecond": 13.866921254977806
+    },
+    "fast|A|heavy": {
+      "lagFramePct": 18.448275862068964,
+      "meanLag": 1.0304597339410893,
+      "maxLag": 16.33333396911621,
+      "longFrames": 0,
+      "rendersPerRun": 67.4,
+      "hingeEventsPerSecond": 14.802670038921203
+    },
+    "fast|B|none": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 12,
+      "hingeEventsPerSecond": 15.419080355155472
+    },
+    "fast|B|moderate": {
+      "lagFramePct": 0,
+      "meanLag": 0,
+      "maxLag": 0,
+      "longFrames": 0,
+      "rendersPerRun": 12,
+      "hingeEventsPerSecond": 14.230836704170486
+    },
+    "fast|B|heavy": {
+      "lagFramePct": 14.94047619047619,
+      "meanLag": 0.8217260914189478,
+      "maxLag": 13.5,
+      "longFrames": 0,
+      "rendersPerRun": 11.8,
+      "hingeEventsPerSecond": 14.7093636825177
+    },
+    "fast|C|none": {
+      "lagFramePct": 20,
+      "meanLag": 1.0344827586206897,
+      "maxLag": 13.5,
+      "longFrames": 0,
+      "rendersPerRun": 9,
+      "hingeEventsPerSecond": 15.20505917049837
+    },
+    "fast|C|moderate": {
+      "lagFramePct": 18.5,
+      "meanLag": 1,
+      "maxLag": 13.5,
+      "longFrames": 0,
+      "rendersPerRun": 9,
+      "hingeEventsPerSecond": 14.38810934601904
+    },
+    "fast|C|heavy": {
+      "lagFramePct": 19.35669155657668,
+      "meanLag": 1.0338885697874785,
+      "maxLag": 13.5,
+      "longFrames": 0,
+      "rendersPerRun": 8.8,
+      "hingeEventsPerSecond": 15.205064922899737
+    }
+  },
+  "flap": {
+    "A|s0": {
+      "statusChanges": 40,
+      "toggles": 20,
+      "cleanDelay": 0.2
+    },
+    "A|s150": {
+      "statusChanges": 40,
+      "toggles": 20,
+      "cleanDelay": 157.2
+    },
+    "C|s0": {
+      "statusChanges": 40,
+      "toggles": 20,
+      "cleanDelay": 7
+    },
+    "C|s150": {
+      "statusChanges": 40,
+      "toggles": 20,
+      "cleanDelay": 179.2
+    }
+  },
+  "versions": {
+    "expo": "58.0.26",
+    "expo-hinge": "58.0.2",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0"
+  }
+}
